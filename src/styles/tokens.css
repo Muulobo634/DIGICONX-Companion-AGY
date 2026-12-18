@@ -1,0 +1,84 @@
+:root {
+  /* Typography */
+  --font-sans: 'Plus Jakarta Sans', 'Noto Sans JP', -apple-system, BlinkMacSystemFont,
+    'Hiragino Kaku Gothic ProN', 'Yu Gothic UI', 'Meiryo', sans-serif;
+  --font-mono: ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace;
+
+  /* Surface & Ink Palette (Light Field-Ready Architectural Theme) */
+  --bg-canvas: #f5f7fa;
+  --bg-surface: #ffffff;
+  --bg-surface-subtle: #f8fafc;
+  --bg-surface-hover: #f1f5f9;
+  --bg-surface-active: #e8eef6;
+
+  --ink-primary: #0f172a;
+  --ink-secondary: #475569;
+  --ink-muted: #64748b;
+  --ink-placeholder: #94a3b8;
+
+  /* Borders */
+  --border-subtle: #e5e9f0;
+  --border-default: #d5dce6;
+  --border-strong: #94a3b8;
+
+  /* Primary Brand Accent: Tokyo Cobalt */
+  --brand-600: #1d4ed8;
+  --brand-700: #1e40af;
+  --brand-500: #2563eb;
+  --brand-100: #dbeafe;
+  --brand-50: #eff6ff;
+
+  /* Semantic Status Colors */
+  --fav-600: #b45309;
+  --fav-500: #f59e0b;
+  --fav-100: #fef3c7;
+  --fav-50: #fffbeb;
+  --fav-border: #fde68a;
+
+  --visit-600: #047857;
+  --visit-500: #10b981;
+  --visit-100: #d1fae5;
+  --visit-50: #ecfdf5;
+  --visit-border: #a7f3d0;
+
+  --danger-600: #b91c1c;
+  --danger-50: #fef2f2;
+  --danger-border: #fecaca;
+
+  /* Logo Monogram Variants (harmonious light editorial tiles) */
+  --logo-purple-bg: linear-gradient(135deg, #f3efff 0%, #e7dcff 100%);
+  --logo-purple-fg: #5b21b6;
+  --logo-blue-bg: linear-gradient(135deg, #eaf3ff 0%, #d7e8ff 100%);
+  --logo-blue-fg: #1d4ed8;
+  --logo-green-bg: linear-gradient(135deg, #e8f8ef 0%, #d1f2e0 100%);
+  --logo-green-fg: #047857;
+  --logo-orange-bg: linear-gradient(135deg, #fff3e8 0%, #ffe4cc 100%);
+  --logo-orange-fg: #c2410c;
+  --logo-teal-bg: linear-gradient(135deg, #e6f7f6 0%, #ccf0ed 100%);
+  --logo-teal-fg: #0f766e;
+  --logo-pink-bg: linear-gradient(135deg, #fcebf3 0%, #fad8e8 100%);
+  --logo-pink-fg: #be185d;
+
+  /* Radii */
+  --radius-xs: 6px;
+  --radius-sm: 10px;
+  --radius-md: 14px;
+  --radius-lg: 18px;
+  --radius-full: 9999px;
+
+  /* Shadows */
+  --shadow-xs: 0 1px 2px rgba(15, 23, 42, 0.04);
+  --shadow-sm: 0 2px 8px -2px rgba(15, 23, 42, 0.06), 0 1px 2px rgba(15, 23, 42, 0.04);
+  --shadow-md: 0 8px 20px -6px rgba(15, 23, 42, 0.1), 0 2px 6px rgba(15, 23, 42, 0.04);
+  --shadow-nav: 0 -4px 16px rgba(15, 23, 42, 0.06);
+
+  /* Layout */
+  --header-height: 60px;
+  --bottom-nav-height: 64px;
+  --max-width: 1120px;
+
+  /* Motion */
+  --ease-out: cubic-bezier(0.2, 0.8, 0.2, 1);
+  --transition-fast: 150ms var(--ease-out);
+  --transition-base: 220ms var(--ease-out);
+}

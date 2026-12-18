@@ -1,0 +1,917 @@
+[
+  {
+    "id": "active-ritech",
+    "name": "株式会社アクティブリテック",
+    "categories": [
+      "XR",
+      "メタバース",
+      "AI",
+      "その他技術",
+      "アニメ・映像",
+      "ゲーム",
+      "イベント企画・制作等"
+    ],
+    "description": "3Dスキャンと3DGSで現実空間をデジタル化し、XRや映像などのコンテンツ制作を支援。",
+    "website": "https://digitaltwin.active-rt.com/",
+    "initials": "AR",
+    "logo": "logo-purple",
+    "tags": [
+      "3Dスキャン",
+      "3DGS",
+      "デジタルツイン"
+    ],
+    "fullDescription": "XGRIDSの3Dスキャナーと3D Gaussian Splattingを活用し、現実空間のデータ化から、VR・AR、メタバース、ゲーム、映像制作や業務システムへの活用まで一貫して支援します。"
+  },
+  {
+    "id": "euphonic",
+    "name": "株式会社ユーフォニック",
+    "categories": [
+      "XR",
+      "メタバース",
+      "AI",
+      "IoT",
+      "ゲーム",
+      "イベント企画・制作等",
+      "自治体・支援機関等"
+    ],
+    "description": "映像・3DCG制作の経験を生かし、XRデバイスやAIを組み合わせた体験を開発。",
+    "website": "https://www.euphonic.co.jp/",
+    "initials": "EU",
+    "logo": "logo-green",
+    "tags": [
+      "映像制作",
+      "3DCG",
+      "AIエージェント"
+    ],
+    "fullDescription": "1987年の創立以来、映像、3DCG、Web、XR、ゲームなどのコンテンツを制作。AIエージェントやガウシアンスプラッティングなどの新技術も活用し、企画から開発・運用まで対応しています。"
+  },
+  {
+    "id": "episotech",
+    "name": "エピソテック株式会社",
+    "categories": [
+      "XR",
+      "AI"
+    ],
+    "description": "作業動画からAIが手順書を作成。スマートグラスやARで現場の学びを支援。",
+    "website": "https://divedx.com/ja/?utm_source=digiconx2027&utm_medium=listing",
+    "initials": "EP",
+    "logo": "logo-orange",
+    "tags": [
+      "生成AI",
+      "手順書",
+      "スマートグラス"
+    ],
+    "fullDescription": "作業を撮影した動画からAIが手順や注意点を整理し、手順書を作成するサービスを提供。既存の文書を取り込み、スマートグラスやスマートフォンのARでも参照できます。"
+  },
+  {
+    "id": "happylife-creators",
+    "name": "HappyLifeCreators株式会社",
+    "categories": [
+      "XR",
+      "AI",
+      "IoT"
+    ],
+    "description": "ソフトウェア、ハードウェア、クラウド、AIを組み合わせたシステム開発。",
+    "website": "https://www.happylifecreators.com/",
+    "initials": "HC",
+    "logo": "logo-blue",
+    "tags": [
+      "システム開発",
+      "IoT",
+      "スマートグラス"
+    ],
+    "fullDescription": "製造、建設、医療福祉、教育、自治体など幅広い分野で、課題に合わせたシステムを企画・開発。スマートグラスの知見を生かしたウェアラブル機器やIoT連携にも対応します。"
+  },
+  {
+    "id": "virtual-kurayoshi",
+    "name": "鳥取県倉吉市（バーチャル倉吉）",
+    "categories": [
+      "メタバース",
+      "イベント企画・制作等",
+      "自治体・支援機関等"
+    ],
+    "description": "倉吉の歴史的な町並みや文化をVRChatのワールドで体験できる地域コンテンツ。",
+    "website": "https://virtual-kurayoshi.jp/",
+    "initials": "倉",
+    "logo": "logo-teal",
+    "tags": [
+      "地域コンテンツ",
+      "VRChat",
+      "観光"
+    ],
+    "fullDescription": "倉吉市の歴史的町並みや地域文化をVRChat上に再現。体験会や自治体間の交流イベントを続け、メタバースを地域の魅力発信や学びの場として活用しています。"
+  },
+  {
+    "id": "metai",
+    "name": "合同会社MetAI",
+    "categories": [
+      "XR",
+      "AI",
+      "アニメ・映像",
+      "ゲーム"
+    ],
+    "description": "画像・動画・3D・音声などを扱う、ローカル環境向け生成AIの導入を支援。",
+    "website": "https://www.met-ai.tech/",
+    "initials": "MA",
+    "logo": "logo-pink",
+    "tags": [
+      "生成AI",
+      "オンプレミス",
+      "画像・動画"
+    ],
+    "fullDescription": "お客様のPCやサーバー内で動作する生成AI環境を提供。画像、動画、3D、音声、漫画などの生成や、導入後の研修・運用を支援しています。"
+  },
+  {
+    "id": "ouen",
+    "name": "OUEN株式会社",
+    "categories": [
+      "AI"
+    ],
+    "description": "学習データが少ない現場にも対応する、外観検査向けAIソフトウェア。",
+    "website": "https://ouenx.com/",
+    "initials": "OU",
+    "logo": "logo-orange",
+    "tags": [
+      "外観検査",
+      "画像認識",
+      "製造業"
+    ],
+    "fullDescription": "学習データ不要の異常検知を含む複数のAI方式を備えた外観検査ソフトウェアを開発。ノーコードで検査工程を組み立て、製造現場での品質確認を支援します。"
+  },
+  {
+    "id": "wark",
+    "name": "株式会社WARK",
+    "categories": [
+      "XR",
+      "メタバース",
+      "AI"
+    ],
+    "description": "企画から制作・開発・配信まで、デジタルコンテンツ制作を一貫して支援。",
+    "website": "https://wark.jp/",
+    "initials": "WK",
+    "logo": "logo-purple",
+    "tags": [
+      "XRコンテンツ",
+      "映像制作",
+      "教育"
+    ],
+    "fullDescription": "教育分野で培ったコンテンツ設計力を生かし、XR・AR、生成AIを活用した制作、アプリやシステム開発、映像撮影・配信などを幅広く手がけています。"
+  },
+  {
+    "id": "vrna47",
+    "name": "港区立産業振興センター",
+    "categories": [
+      "自治体・支援機関等"
+    ],
+    "description": "港区の産業支援拠点。会議施設や創作機器、コワーキング環境を提供し、企業の交流と事業づくりを支援します。",
+    "website": "https://minato-sansin.com/",
+    "initials": "港区",
+    "logo": "logo-purple",
+    "tags": [],
+    "fullDescription": "港区の産業支援拠点。会議施設や創作機器、コワーキング環境を提供し、企業の交流と事業づくりを支援します。"
+  },
+  {
+    "id": "motomachi-lab",
+    "name": "元町デジタルものづくりラボ",
+    "categories": [
+      "AI",
+      "その他技術",
+      "ゲーム"
+    ],
+    "description": "ゲーム技術と火災シミュレーションを組み合わせた消防・防災体験を開発。",
+    "website": "https://ronsard.sakura.ne.jp/sokyu/index.html",
+    "initials": "元",
+    "logo": "logo-blue",
+    "tags": [
+      "ゲーム開発",
+      "防災教育",
+      "シミュレーション"
+    ],
+    "fullDescription": "Unityと火災シミュレーションを連携した「SOKYU: OPERATION RESCUE BLAZE SERIES」を開発。ゲームの体験を消防訓練や防災教育に生かすことを目指しています。"
+  },
+  {
+    "id": "agworks",
+    "name": "有限会社エージーワークス",
+    "categories": [
+      "XR",
+      "その他技術"
+    ],
+    "description": "Webと3Dを活用し、商品を体験できるシミュレーターやショールームを開発。",
+    "website": "https://www.ag-works.com/",
+    "initials": "AG",
+    "logo": "logo-green",
+    "tags": [
+      "3Dシミュレーター",
+      "AR",
+      "Web"
+    ],
+    "fullDescription": "商品の色や素材を画面上で組み合わせられる3Dシミュレーターや、Web上のバーチャルショールーム、ARコンテンツをオーダーメイドで構築します。"
+  },
+  {
+    "id": "mountain-studio",
+    "name": "株式会社マウンテンスタジオ",
+    "categories": [
+      "AI",
+      "アニメ・映像",
+      "ゲーム"
+    ],
+    "description": "デザイン性の高い映像制作と、ローカルAIを活用した映像制作工程を提案。",
+    "website": "https://mountain-st.com/LP/",
+    "initials": "MS",
+    "logo": "logo-pink",
+    "tags": [
+      "映像制作",
+      "3DCG",
+      "ローカルAI"
+    ],
+    "fullDescription": "ゲーム映像や企業映像などを、構図や色、動きまで設計して制作。3DCGとローカル環境のAIを組み合わせ、制作データを外部に出さないワークフローにも対応します。"
+  },
+  {
+    "id": "metadata",
+    "name": "メタデータ株式会社",
+    "categories": [
+      "AI"
+    ],
+    "description": "根拠を確認しながら改善できる、日本語に強い社内向けRAG生成AI。",
+    "website": "https://metadata.co.jp/",
+    "initials": "MD",
+    "logo": "logo-teal",
+    "tags": [
+      "生成AI",
+      "RAG",
+      "自然言語処理"
+    ],
+    "fullDescription": "検索やテキスト分析の技術を基に、回答の根拠確認と品質評価を備えたRAG製品「ChatBrid」を提供。社内ネットワーク内で完結する構成にも対応します。"
+  },
+  {
+    "id": "s4q3rc",
+    "name": "ビット・パーク株式会社",
+    "categories": [
+      "IoT",
+      "自治体・支援機関等"
+    ],
+    "description": "避難所の鍵を遠隔管理できるIoTキーボックス「ココBOX II」を展示し、災害時の迅速な開設を支援します。",
+    "website": "https://www.bitpark.com/",
+    "initials": "ビッ",
+    "logo": "logo-blue",
+    "tags": [],
+    "fullDescription": "避難所の鍵を遠隔管理できるIoTキーボックス「ココBOX II」を展示し、災害時の迅速な開設を支援します。"
+  },
+  {
+    "id": "nuz8fm",
+    "name": "福岡県みやこ町",
+    "categories": [
+      "自治体・支援機関等",
+      "その他"
+    ],
+    "description": "地域の対話と官民連携を通じ、教育や遊休施設の活用など、みやこ町の新しい地域づくりを紹介します。",
+    "website": "https://www.town.miyako.lg.jp/",
+    "initials": "福岡",
+    "logo": "logo-purple",
+    "tags": [],
+    "fullDescription": "地域の対話と官民連携を通じ、教育や遊休施設の活用など、みやこ町の新しい地域づくりを紹介します。"
+  },
+  {
+    "id": "spincut-dj",
+    "name": "SpinCutDJ",
+    "categories": [
+      "メタバース",
+      "音楽",
+      "イベント企画・制作等",
+      "その他"
+    ],
+    "description": "DJプレイをバーチャルステージへ配信し、アバターで一緒に楽しめるサービス。",
+    "website": "https://spincutdj.com/",
+    "initials": "DJ",
+    "logo": "logo-orange",
+    "tags": [
+      "音楽",
+      "ライブ配信",
+      "アバター"
+    ],
+    "fullDescription": "iPadでのミックスやスクラッチをSpinCut Worldへライブ配信。視聴者はブラウザーから参加し、アバターを選んで離れた場所の仲間とDJプレイを楽しめます。"
+  },
+  {
+    "id": "hakase",
+    "name": "株式会社博士.com",
+    "categories": [
+      "AI"
+    ],
+    "description": "AIナレーションやテンプレートを使った動画編集と、動画活用を支援。",
+    "website": "https://media-hakase.com/",
+    "initials": "博",
+    "logo": "logo-blue",
+    "tags": [
+      "動画制作",
+      "AIナレーション",
+      "動画配信"
+    ],
+    "fullDescription": "ブラウザーで使える動画編集ツール「メディア博士」を提供。動画の企画・制作から、社内研修や商品紹介向けの動画配信サイト構築、活用支援まで対応します。"
+  },
+  {
+    "id": "customedia",
+    "name": "株式会社カスタメディア",
+    "categories": [
+      "AI"
+    ],
+    "description": "文章からサービスの試作品を作成できるAI開発ツールを提供。",
+    "website": "https://service.customedia.co.jp/",
+    "initials": "CM",
+    "logo": "logo-purple",
+    "tags": [
+      "AI開発",
+      "試作",
+      "マッチング"
+    ],
+    "fullDescription": "作りたいサービスを文章で伝えると画面やデータベースの土台を生成する開発ツール「S-MASE」を提供。試作・検証から本番開発、公開後の改善まで支援します。"
+  },
+  {
+    "id": "8t6v6y",
+    "name": "株式会社ハニカムラボ",
+    "categories": [
+      "XR",
+      "メタバース",
+      "AI",
+      "IoT",
+      "その他技術"
+    ],
+    "description": "AIと会話できるXR案内や、施設に合わせたインタラクティブな体験・システムの開発を紹介します。",
+    "website": "https://www.honeycomb-lab.co.jp/",
+    "initials": "ハニ",
+    "logo": "logo-green",
+    "tags": [],
+    "fullDescription": "AIと会話できるXR案内や、施設に合わせたインタラクティブな体験・システムの開発を紹介します。"
+  },
+  {
+    "id": "myq7tz",
+    "name": "シフタルト",
+    "categories": [
+      "XR",
+      "AI",
+      "その他技術",
+      "アニメ・映像",
+      "音楽"
+    ],
+    "description": "VR映像を編集中にヘッドセットで確認できる、Premiere／After Effects向けプレビューツールを開発しています。",
+    "website": "https://note.com/shiftalt/n/nea70c3ccbeb5",
+    "initials": "シフ",
+    "logo": "logo-blue",
+    "tags": [],
+    "fullDescription": "VR映像を編集中にヘッドセットで確認できる、Premiere／After Effects向けプレビューツールを開発しています。"
+  },
+  {
+    "id": "nca6ex",
+    "name": "株式会社Rabbitly",
+    "categories": [
+      "XR",
+      "メタバース",
+      "AI",
+      "IoT",
+      "その他技術",
+      "アニメ・映像",
+      "ゲーム",
+      "イベント企画・制作等",
+      "その他"
+    ],
+    "description": "AI導入支援や業務システム開発に加え、メタバースオフィスやプロジェクト管理サービスを展開します。",
+    "website": "https://rabbitly.jp/",
+    "initials": "RA",
+    "logo": "logo-purple",
+    "tags": [],
+    "fullDescription": "AI導入支援や業務システム開発に加え、メタバースオフィスやプロジェクト管理サービスを展開します。"
+  },
+  {
+    "id": "jkdqs6",
+    "name": "ものや合同会社",
+    "categories": [
+      "その他技術",
+      "その他"
+    ],
+    "description": "視覚特性や作業環境に合わせたカスタムアイウェアを、光学と両眼視機能の評価をもとに提案します。",
+    "website": "https://www.meganemono.com/",
+    "initials": "もの",
+    "logo": "logo-orange",
+    "tags": [],
+    "fullDescription": "視覚特性や作業環境に合わせたカスタムアイウェアを、光学と両眼視機能の評価をもとに提案します。"
+  },
+  {
+    "id": "e97y7q",
+    "name": "株式会社ステラリンク",
+    "categories": [
+      "XR",
+      "AI",
+      "その他"
+    ],
+    "description": "AIやXRを活用したアバター接客、案内、チャットボットなどのコミュニケーションサービスを提供します。",
+    "website": "https://stellarlink.co.jp/",
+    "initials": "ステ",
+    "logo": "logo-teal",
+    "tags": [],
+    "fullDescription": "AIやXRを活用したアバター接客、案内、チャットボットなどのコミュニケーションサービスを提供します。"
+  },
+  {
+    "id": "rzmmqt",
+    "name": "株式会社タニスタ",
+    "categories": [
+      "XR"
+    ],
+    "description": "未来の体験を学びや行動につなげるXRコンテンツと、体験空間のレンタルサービスを展開しています。",
+    "website": "https://www.tanista.net/",
+    "initials": "タニ",
+    "logo": "logo-pink",
+    "tags": [],
+    "fullDescription": "未来の体験を学びや行動につなげるXRコンテンツと、体験空間のレンタルサービスを展開しています。"
+  },
+  {
+    "id": "8s6eht",
+    "name": "株式会社フレームシンセシス",
+    "categories": [
+      "XR",
+      "AI",
+      "イベント企画・制作等"
+    ],
+    "description": "VRコンテンツやマルチプレイヤー体験の企画・開発を行い、映像視聴やゲームのXR活用を支援します。",
+    "website": "https://framesynthesis.co.jp/",
+    "initials": "フレ",
+    "logo": "logo-green",
+    "tags": [],
+    "fullDescription": "VRコンテンツやマルチプレイヤー体験の企画・開発を行い、映像視聴やゲームのXR活用を支援します。"
+  },
+  {
+    "id": "ev4qnb",
+    "name": "GeeXai株式会社",
+    "categories": [
+      "AI",
+      "アニメ・映像"
+    ],
+    "description": "AIキャラクターとのリアルタイム対話を通じて、企業と顧客の新しいコミュニケーションを実現します。",
+    "website": "https://geexai.org/",
+    "initials": "GE",
+    "logo": "logo-blue",
+    "tags": [],
+    "fullDescription": "AIキャラクターとのリアルタイム対話を通じて、企業と顧客の新しいコミュニケーションを実現します。"
+  },
+  {
+    "id": "mzh8vq",
+    "name": "zeteoh株式会社",
+    "categories": [
+      "AI",
+      "IoT"
+    ],
+    "description": "既存のWi-Fi環境とAIを活用し、ビーコン設置を抑えた屋内位置測位ソリューションを提供します。",
+    "website": "https://zeteoh.com/",
+    "initials": "ZE",
+    "logo": "logo-purple",
+    "tags": [],
+    "fullDescription": "既存のWi-Fi環境とAIを活用し、ビーコン設置を抑えた屋内位置測位ソリューションを提供します。"
+  },
+  {
+    "id": "th4tgb",
+    "name": "三次元迷路工房",
+    "categories": [
+      "XR",
+      "メタバース",
+      "AI",
+      "ゲーム",
+      "イベント企画・制作等"
+    ],
+    "description": "紙箱の迷路とWebARを組み合わせ、配布後も遊べる体験型の販促コンテンツを制作します。",
+    "website": "https://hakomazeweb-48388.web.app/?utm_source=digiconx2027_web",
+    "initials": "三次",
+    "logo": "logo-orange",
+    "tags": [],
+    "fullDescription": "紙箱の迷路とWebARを組み合わせ、配布後も遊べる体験型の販促コンテンツを制作します。"
+  },
+  {
+    "id": "ucahch",
+    "name": "Organic Mobility株式会社",
+    "categories": [
+      "AI",
+      "IoT",
+      "その他技術"
+    ],
+    "description": "文書やメールなどの情報をまとめ、AIで産業業務の検索・処理を支援する「Docwize」を提供します。",
+    "website": "https://organic-mobility.com/",
+    "initials": "OM",
+    "logo": "logo-teal",
+    "tags": [],
+    "fullDescription": "文書やメールなどの情報をまとめ、AIで産業業務の検索・処理を支援する「Docwize」を提供します。"
+  },
+  {
+    "id": "7d3228",
+    "name": "Mintomo株式会社",
+    "categories": [
+      "IoT",
+      "イベント企画・制作等",
+      "自治体・支援機関等"
+    ],
+    "description": "ゲーム開発の知見を活かした企画や、地域・イベント向けのデジタル体験づくりに取り組んでいます。",
+    "website": "https://mintomo.co.jp/",
+    "initials": "MI",
+    "logo": "logo-pink",
+    "tags": [],
+    "fullDescription": "ゲーム開発の知見を活かした企画や、地域・イベント向けのデジタル体験づくりに取り組んでいます。"
+  },
+  {
+    "id": "qx88se",
+    "name": "株式会社アドリブワークス",
+    "categories": [
+      "AI"
+    ],
+    "description": "スマートロッカーでのレンタル・テスト販売とAIインタビューを組み合わせ、市場調査を支援します。",
+    "website": "https://adlibworks.co.jp/",
+    "initials": "アド",
+    "logo": "logo-green",
+    "tags": [],
+    "fullDescription": "スマートロッカーでのレンタル・テスト販売とAIインタビューを組み合わせ、市場調査を支援します。"
+  },
+  {
+    "id": "bd3xdd",
+    "name": "てことば",
+    "categories": [
+      "その他技術"
+    ],
+    "description": "カメラで手の動きを確かめながら、手話表現を練習できるアプリ「てことば」を開発しています。",
+    "website": "https://tekotoba.com/",
+    "initials": "てこ",
+    "logo": "logo-blue",
+    "tags": [],
+    "fullDescription": "カメラで手の動きを確かめながら、手話表現を練習できるアプリ「てことば」を開発しています。"
+  },
+  {
+    "id": "9nv7p3",
+    "name": "ユニバースプロダクション株式会社",
+    "categories": [
+      "XR",
+      "メタバース",
+      "Web3・ブロックチェーン",
+      "AI",
+      "アニメ・映像",
+      "音楽",
+      "イベント企画・制作等",
+      "自治体・支援機関等"
+    ],
+    "description": "地域メディアと連携したIPやタレントを軸に、VTuber活動やライブ・メタバース企画を展開します。",
+    "website": "https://unibirth.live/",
+    "initials": "ユニ",
+    "logo": "logo-purple",
+    "tags": [],
+    "fullDescription": "地域メディアと連携したIPやタレントを軸に、VTuber活動やライブ・メタバース企画を展開します。"
+  },
+  {
+    "id": "hmvzk6",
+    "name": "株式会社クルックー",
+    "categories": [
+      "XR",
+      "イベント企画・制作等",
+      "自治体・支援機関等"
+    ],
+    "description": "城跡や歴史的な場所で過去の景観を体験できる、現地連動型のXRコンテンツを企画・制作します。",
+    "website": "https://cluckoo.jp/",
+    "initials": "クル",
+    "logo": "logo-orange",
+    "tags": [],
+    "fullDescription": "城跡や歴史的な場所で過去の景観を体験できる、現地連動型のXRコンテンツを企画・制作します。"
+  },
+  {
+    "id": "b5r6f3",
+    "name": "株式会社eiicon",
+    "categories": [
+      "イベント企画・制作等",
+      "自治体・支援機関等",
+      "その他"
+    ],
+    "description": "東京都の次世代通信技術活用事業を通じ、スタートアップと現場課題の解決・新規事業創出を支援します。",
+    "website": "https://corp.eiicon.net/",
+    "initials": "EI",
+    "logo": "logo-teal",
+    "tags": [],
+    "fullDescription": "東京都の次世代通信技術活用事業を通じ、スタートアップと現場課題の解決・新規事業創出を支援します。"
+  },
+  {
+    "id": "33n4d3",
+    "name": "KUMA Lab",
+    "categories": [
+      "XR",
+      "メタバース",
+      "アニメ・映像"
+    ],
+    "description": "3DCGとUnityを組み合わせ、映像やVRなどのビジュアル・インタラクティブコンテンツを制作します。",
+    "website": "https://xr-meta-biz.tokyo/exhibitors2027/33n4d3",
+    "initials": "KL",
+    "logo": "logo-pink",
+    "tags": [],
+    "fullDescription": "3DCGとUnityを組み合わせ、映像やVRなどのビジュアル・インタラクティブコンテンツを制作します。"
+  },
+  {
+    "id": "qsjt6b",
+    "name": "株式会社フジテレビジョン",
+    "categories": [
+      "アニメ・映像",
+      "イベント企画・制作等",
+      "自治体・支援機関等",
+      "その他"
+    ],
+    "description": "テレビ番組制作の知見をもとに、プロデューサーが仕事や制作に関する相談に応じます。",
+    "website": "https://www.youtube.com/@shigoto",
+    "initials": "フジ",
+    "logo": "logo-green",
+    "tags": [],
+    "fullDescription": "テレビ番組制作の知見をもとに、プロデューサーが仕事や制作に関する相談に応じます。"
+  },
+  {
+    "id": "sutsfd",
+    "name": "IPS Pro, Inc.",
+    "categories": [
+      "AI",
+      "その他技術"
+    ],
+    "description": "電話番号・通信回線からAI、CTI、CRM連携までをまとめて提供する通信・業務ソリューションです。",
+    "website": "https://ipspro.co.jp/",
+    "initials": "IP",
+    "logo": "logo-blue",
+    "tags": [],
+    "fullDescription": "電話番号・通信回線からAI、CTI、CRM連携までをまとめて提供する通信・業務ソリューションです。"
+  },
+  {
+    "id": "h8kv7r",
+    "name": "株式会社ビッグマンプロジェクト",
+    "categories": [
+      "ゲーム",
+      "イベント企画・制作等"
+    ],
+    "description": "地域で開催できるeスポーツイベント「THROW the SPARK」を通じて、参加と地域のにぎわいを生み出します。",
+    "website": "https://setouchi-sparks.com/",
+    "initials": "ビッ",
+    "logo": "logo-purple",
+    "tags": [],
+    "fullDescription": "地域で開催できるeスポーツイベント「THROW the SPARK」を通じて、参加と地域のにぎわいを生み出します。"
+  },
+  {
+    "id": "jk9es7",
+    "name": "株式会社7shot",
+    "categories": [
+      "アニメ・映像",
+      "ゲーム",
+      "イベント企画・制作等",
+      "その他"
+    ],
+    "description": "テレビ、SNS、映像、イベント、グッズを組み合わせ、企画から実施まで一貫したプロモーションを支援します。",
+    "website": "https://7shot.jp/",
+    "initials": "7S",
+    "logo": "logo-orange",
+    "tags": [],
+    "fullDescription": "テレビ、SNS、映像、イベント、グッズを組み合わせ、企画から実施まで一貫したプロモーションを支援します。"
+  },
+  {
+    "id": "269c6b",
+    "name": "株式会社MERGY",
+    "categories": [
+      "AI",
+      "アニメ・映像"
+    ],
+    "description": "AIを使って、アニメ製作委員会の収益分配やライセンス審査などの実務を効率化します。",
+    "website": "https://mergy.co.jp/",
+    "initials": "ME",
+    "logo": "logo-teal",
+    "tags": [],
+    "fullDescription": "AIを使って、アニメ製作委員会の収益分配やライセンス審査などの実務を効率化します。"
+  },
+  {
+    "id": "vvfpek",
+    "name": "株式会社ClaN Entertainment",
+    "categories": [
+      "アニメ・映像",
+      "ゲーム",
+      "音楽",
+      "イベント企画・制作等"
+    ],
+    "description": "VTuberやクリエイターの起用、タイアップ動画・配信など、エンタメ領域のプロモーションを支援します。",
+    "website": "https://clan-entertainment.com/",
+    "initials": "CE",
+    "logo": "logo-pink",
+    "tags": [],
+    "fullDescription": "VTuberやクリエイターの起用、タイアップ動画・配信など、エンタメ領域のプロモーションを支援します。"
+  },
+  {
+    "id": "s3hckt",
+    "name": "クランテーブル株式会社",
+    "categories": [
+      "AI"
+    ],
+    "description": "AIや業務システムの試作を通じ、製造・卸などの現場業務を画面設計から改善する支援を行います。",
+    "website": "https://clantable.com/ai-dev",
+    "initials": "クラ",
+    "logo": "logo-green",
+    "tags": [],
+    "fullDescription": "AIや業務システムの試作を通じ、製造・卸などの現場業務を画面設計から改善する支援を行います。"
+  },
+  {
+    "id": "papmcv",
+    "name": "リヴィーズジャンプ",
+    "categories": [
+      "AI",
+      "その他技術"
+    ],
+    "description": "気軽に話せるキャラクターAIを通じて、日々の対話や前向きな自己理解をサポートします。",
+    "website": "https://livies.jp/",
+    "initials": "リヴ",
+    "logo": "logo-blue",
+    "tags": [],
+    "fullDescription": "気軽に話せるキャラクターAIを通じて、日々の対話や前向きな自己理解をサポートします。"
+  },
+  {
+    "id": "bsewqx",
+    "name": "合同会社アウルコンサルティング",
+    "categories": [
+      "AI"
+    ],
+    "description": "日常の業務記録から判断の経緯を整理し、根拠を確認できる社内ナレッジ活用を支援します。",
+    "website": "https://owlc.co.jp/uzumaki/",
+    "initials": "アウ",
+    "logo": "logo-purple",
+    "tags": [],
+    "fullDescription": "日常の業務記録から判断の経緯を整理し、根拠を確認できる社内ナレッジ活用を支援します。"
+  },
+  {
+    "id": "w5cy8p",
+    "name": "New Story Inc.",
+    "categories": [
+      "XR",
+      "メタバース",
+      "AI",
+      "ゲーム",
+      "音楽",
+      "イベント企画・制作等",
+      "その他"
+    ],
+    "description": "ゲームやXRプロダクトを企画・開発・運営し、利用者の反応を活かした継続的な改善を行います。",
+    "website": "https://newstory-inc.com/",
+    "initials": "NS",
+    "logo": "logo-orange",
+    "tags": [],
+    "fullDescription": "ゲームやXRプロダクトを企画・開発・運営し、利用者の反応を活かした継続的な改善を行います。"
+  },
+  {
+    "id": "aawr24",
+    "name": "三菱電機株式会社",
+    "categories": [
+      "XR",
+      "メタバース",
+      "AI",
+      "その他技術",
+      "アニメ・映像",
+      "音楽"
+    ],
+    "description": "現実の空間や物をデジタル化し、臨場感のある映像・XR体験として届ける技術を紹介します。",
+    "website": "https://www.mitsubishielectric.co.jp/ja/",
+    "initials": "三菱",
+    "logo": "logo-teal",
+    "tags": [],
+    "fullDescription": "現実の空間や物をデジタル化し、臨場感のある映像・XR体験として届ける技術を紹介します。"
+  },
+  {
+    "id": "vndr25",
+    "name": "株式会社coiai",
+    "categories": [
+      "AI"
+    ],
+    "description": "機密情報を外部へ出さずに使える、オンプレミス型のAI環境を提供します。",
+    "website": "https://coiai.net/",
+    "initials": "CO",
+    "logo": "logo-pink",
+    "tags": [],
+    "fullDescription": "機密情報を外部へ出さずに使える、オンプレミス型のAI環境を提供します。"
+  },
+  {
+    "id": "uwvk2h",
+    "name": "イナカ都市_大森信幸",
+    "categories": [
+      "XR",
+      "メタバース",
+      "アニメ・映像",
+      "イベント企画・制作等"
+    ],
+    "description": "XR・メタバース・映像分野の取り組みを紹介します。詳しい事業情報は公式プロフィールをご確認ください。",
+    "website": "https://inakatoshi.com/",
+    "initials": "イナ",
+    "logo": "logo-green",
+    "tags": [],
+    "fullDescription": "XR・メタバース・映像分野の取り組みを紹介します。詳しい事業情報は公式プロフィールをご確認ください。"
+  },
+  {
+    "id": "69w5qv",
+    "name": "株式会社TouchStar",
+    "categories": [
+      "XR",
+      "その他技術",
+      "アニメ・映像",
+      "ゲーム",
+      "音楽"
+    ],
+    "description": "音から触覚表現を作り、ブラウザーとQRコードを使ってスマートフォンに届ける技術を紹介します。",
+    "website": "https://touch-star.com/",
+    "initials": "TO",
+    "logo": "logo-blue",
+    "tags": [],
+    "fullDescription": "音から触覚表現を作り、ブラウザーとQRコードを使ってスマートフォンに届ける技術を紹介します。"
+  },
+  {
+    "id": "h52qsr",
+    "name": "株式会社Stayway",
+    "categories": [
+      "その他"
+    ],
+    "description": "AI・DXの開発やシステム導入、設備投資に活用できる補助金について、企業の相談を支援します。",
+    "website": "https://stayway.co.jp/",
+    "initials": "ST",
+    "logo": "logo-purple",
+    "tags": [],
+    "fullDescription": "AI・DXの開発やシステム導入、設備投資に活用できる補助金について、企業の相談を支援します。"
+  },
+  {
+    "id": "m8pxtp",
+    "name": "株式会社フェアグラウンド",
+    "categories": [
+      "AI"
+    ],
+    "description": "AIと自動化に、定例会や問い合わせ対応などの活用支援を組み合わせた業務改善サービスを開発します。",
+    "website": "https://www.fairground.co.jp/",
+    "initials": "フェ",
+    "logo": "logo-orange",
+    "tags": [],
+    "fullDescription": "AIと自動化に、定例会や問い合わせ対応などの活用支援を組み合わせた業務改善サービスを開発します。"
+  },
+  {
+    "id": "y2drmx",
+    "name": "株式会社ソフィアコミュニケーションズ",
+    "categories": [
+      "Web3・ブロックチェーン",
+      "自治体・支援機関等"
+    ],
+    "description": "人材育成やキャリア支援、起業セミナーを通じて、地域の人材交流と関係人口づくりに取り組みます。",
+    "website": "https://sophiacommunications.net/",
+    "initials": "ソフ",
+    "logo": "logo-teal",
+    "tags": [],
+    "fullDescription": "人材育成やキャリア支援、起業セミナーを通じて、地域の人材交流と関係人口づくりに取り組みます。"
+  },
+  {
+    "id": "94rjzt",
+    "name": "産業技術総合研究所 / 未来コア・デジタル技術連携研究室",
+    "categories": [
+      "XR",
+      "AI",
+      "IoT",
+      "その他"
+    ],
+    "description": "ソフトバンクと産総研の連携研究成果を、デモを交えて紹介します。",
+    "website": "https://www.ipri.aist.go.jp/fcdtcrl/index.html",
+    "initials": "産業",
+    "logo": "logo-pink",
+    "tags": [],
+    "fullDescription": "ソフトバンクと産総研の連携研究成果を、デモを交えて紹介します。"
+  },
+  {
+    "id": "suw8py",
+    "name": "世田谷技研",
+    "categories": [
+      "XR",
+      "その他技術"
+    ],
+    "description": "XR分野の開発を中心に、小規模な案件から保守・運用まで柔軟に対応します。",
+    "website": "https://note.com/ueken10",
+    "initials": "世田",
+    "logo": "logo-green",
+    "tags": [],
+    "fullDescription": "XR分野の開発を中心に、小規模な案件から保守・運用まで柔軟に対応します。"
+  },
+  {
+    "id": "krvvq4",
+    "name": "OselAI株式会社",
+    "categories": [
+      "AI",
+      "アニメ・映像",
+      "ゲーム"
+    ],
+    "description": "設定から複数の物語展開を生成し、書き手が比較・編集できるAIシナリオ支援を紹介します。",
+    "website": "https://ai-scenariste.com/ja/",
+    "initials": "OS",
+    "logo": "logo-blue",
+    "tags": [],
+    "fullDescription": "設定から複数の物語展開を生成し、書き手が比較・編集できるAIシナリオ支援を紹介します。"
+  },
+  {
+    "id": "as7mut",
+    "name": "MIG株式会社",
+    "categories": [
+      "その他"
+    ],
+    "description": "公式プロフィールでは、事業内容の詳細はまだ公開されていません。",
+    "website": "https://xr-meta-biz.tokyo/exhibitors2027/as7mut",
+    "initials": "MI",
+    "logo": "logo-purple",
+    "tags": [],
+    "fullDescription": "公式プロフィールでは、事業内容の詳細はまだ公開されていません。"
+  }
+]
