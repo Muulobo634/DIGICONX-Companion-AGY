@@ -1,10 +1,11 @@
-import { CheckCircle2, ChevronRight, FileText, Star } from 'lucide-react';
-import type { Exhibitor, ExhibitorUserRecord } from '../types';
+import { CheckCircle2, ChevronRight, FileText, MapPin, Star } from 'lucide-react';
+import type { BoothInfo, Exhibitor, ExhibitorUserRecord } from '../types';
 import { ExhibitorLogo } from './ExhibitorLogo';
 
 interface ExhibitorCardProps {
   exhibitor: Exhibitor;
   record: ExhibitorUserRecord;
+  boothInfo?: BoothInfo;
   onOpenDetail: (exhibitorId: string) => void;
   onToggleFavorite: (exhibitorId: string) => void;
   onToggleVisited: (exhibitorId: string) => void;
@@ -15,6 +16,7 @@ const MAX_VISIBLE_CATEGORIES = 3;
 export function ExhibitorCard({
   exhibitor,
   record,
+  boothInfo,
   onOpenDetail,
   onToggleFavorite,
   onToggleVisited,
@@ -49,6 +51,12 @@ export function ExhibitorCard({
           <h2 className="card-name">{exhibitor.name}</h2>
           <div className="card-meta-line">
             <span className="exhibitor-id-code">{exhibitor.id}</span>
+            {boothInfo && (
+              <span className="status-badge is-booth" title={`出典: ${boothInfo.sourceLabel}`}>
+                <MapPin size={11} />
+                {boothInfo.booth}
+              </span>
+            )}
             {record.isVisited && (
               <span className="status-badge is-visited">
                 <CheckCircle2 size={11} />

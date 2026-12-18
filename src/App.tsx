@@ -3,15 +3,16 @@ import { AlertTriangle, RotateCcw, SearchX } from 'lucide-react';
 import { ActivitySummaryView } from './components/ActivitySummaryView';
 import { BottomNav } from './components/BottomNav';
 import { DataManagementView } from './components/DataManagementView';
+import { EventInfoBanner } from './components/EventInfoBanner';
 import { ExhibitorCard } from './components/ExhibitorCard';
 import { ExhibitorDetail } from './components/ExhibitorDetail';
 import { Header } from './components/Header';
 import { SearchFilterBar } from './components/SearchFilterBar';
 import { useUserData } from './hooks/useUserData';
 import { computeActivitySummary } from './lib/analytics';
-import { extractCategories, fetchExhibitors } from './lib/exhibitors';
+import { extractCategories, fetchExhibitors, fetchLatestEventInfo } from './lib/exhibitors';
 import { filterAndSortExhibitors, hasActiveFilters } from './lib/filters';
-import type { ActiveTab, Exhibitor, FilterState } from './types';
+import type { ActiveTab, Exhibitor, FilterState, LatestEventInfo } from './types';
 
 const INITIAL_FILTER: FilterState = {
   nameQuery: '',
@@ -24,6 +25,7 @@ const INITIAL_FILTER: FilterState = {
 
 export function App() {
   const [exhibitors, setExhibitors] = useState<Exhibitor[]>([]);
+  const [latestInfo, setLatestInfo] = useState<LatestEventInfo | null>(null);
   const [loading, setLoading] = useState(true);
   const [loadError, setLoadError] = useState<string | null>(null);
 
@@ -53,10 +55,11 @@ export function App() {
 
   useEffect(() => {
     let cancelled = false;
-    fetchExhibitors()
-      .then((data) => {
+    Promise.all([fetchExhibitors(), fetchLatestEventInfo()])
+      .then(([data, info]) => {
         if (!cancelled) {
           setExhibitors(data);
+          setLatestInfo(info);
           setLoadError(null);
           setLoading(false);
         }
@@ -89,8 +92,8 @@ export function App() {
   );
 
   const filteredExhibitors = useMemo(
-    () => filterAndSortExhibitors(exhibitors, userState.records, filter),
-    [exhibitors, userState.records, filter]
+    () => filterAndSortExhibitors(exhibitors, userState.records, filter, latestInfo?.boothNumbers),
+    [exhibitors, userState.records, filter, latestInfo?.boothNumbers]
   );
 
   const selectedExhibitor = useMemo(
@@ -211,6 +214,7 @@ export function App() {
           <ExhibitorDetail
             exhibitor={selectedExhibitor}
             record={getRecord(selectedExhibitor.id)}
+            boothInfo={latestInfo?.boothNumbers[selectedExhibitor.id]}
             globalCustomQuestions={userState.globalCustomQuestions}
             onBack={handleBackToList}
             onToggleFavorite={() => toggleFavorite(selectedExhibitor.id)}
@@ -234,11 +238,15 @@ export function App() {
               <div>
                 <h1 className="page-title">出展者一覧</h1>
                 <p className="page-caption tabular-nums">
-                  全 {exhibitors.length} 社 · お気に入り {summary.favoriteCount} 社 · 訪問済み{' '}
-                  {summary.visitedCount} 社
+                  収録 {exhibitors.length} 社（全体約200社予定） · お気に入り {summary.favoriteCount}{' '}
+                  社 · 訪問済み {summary.visitedCount} 社
                 </p>
               </div>
             </div>
+
+            {latestInfo && (
+              <EventInfoBanner info={latestInfo} loadedExhibitorCount={exhibitors.length} />
+            )}
 
             <SearchFilterBar
               filter={filter}
@@ -279,6 +287,7 @@ export function App() {
                     key={exhibitor.id}
                     exhibitor={exhibitor}
                     record={getRecord(exhibitor.id)}
+                    boothInfo={latestInfo?.boothNumbers[exhibitor.id]}
                     onOpenDetail={handleOpenDetail}
                     onToggleFavorite={toggleFavorite}
                     onToggleVisited={toggleVisited}

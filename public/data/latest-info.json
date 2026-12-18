@@ -1,0 +1,150 @@
+{
+  "lastVerifiedDate": "2026-12-18",
+  "officialSiteUrl": "https://xr-meta-biz.tokyo/",
+  "officialExhibitorsStatus": {
+    "state": "temporarily_unavailable",
+    "checkedAt": "2026-12-18",
+    "note": "公式の「出展者検索」ページ（xr-meta-biz.tokyo/exhibitors2027/）は現在一時停止中（HTTP 503）のため、既存57社に加え一次情報（公式プレスリリース・企業発表）で出展確認できた2社および小間番号7社分を先行反映しています。"
+  },
+  "eventMeta": {
+    "officialTitle": "TOKYO DIGICONX 2027（第4回TOKYO XR・メタバース＆コンテンツ ビジネスワールド）",
+    "dates": "2027年1月13日(水)〜15日(金)",
+    "hours": "10:00〜18:00（最終日は17:00まで）",
+    "venue": "有明GYM-EX（ジメックス）",
+    "address": "東京都江東区有明1-10-1",
+    "access": "ゆりかもめ「有明テニスの森駅」徒歩約5分 ／ りんかい線「国際展示場駅」徒歩約17分",
+    "venueNotice": "※前回の東京ビッグサイト南展示棟とは会場が異なります。",
+    "admission": "無料（事前登録制）",
+    "expectedExhibitors": "約200の企業・団体（2026年12月17日 東京都報道発表）",
+    "organizer": "XR・メタバース等産業展実行委員会（東京都、一般社団法人XRコンソーシアム、一般社団法人Metaverse Japan、東京商工会議所）",
+    "ambassadors": [
+      {
+        "name": "せきぐちあいみ",
+        "role": "XRアーティスト（4年連続アンバサダー／開会式でAI融合ライブドローイング実施予定）"
+      },
+      {
+        "name": "小島よしお",
+        "role": "お笑いタレント（初心者代表アンバサダー／1月13日ステージ登壇＆ブース体験）"
+      }
+    ]
+  },
+  "boothNumbers": {
+    "ouen": {
+      "booth": "テ-E01",
+      "sourceLabel": "OUEN株式会社 公式告知 (2026/12/09)",
+      "sourceUrl": "https://ouenx.com/digiconx2027/"
+    },
+    "episotech": {
+      "booth": "テ-E02",
+      "sourceLabel": "エピソテック株式会社 公式告知",
+      "sourceUrl": "https://help.divedx.com/hc/ja/articles/5845169587486"
+    },
+    "customedia": {
+      "booth": "テ-G09",
+      "sourceLabel": "PR TIMES (2026/12/17)",
+      "sourceUrl": "https://prtimes.jp/main/html/rd/p/000000493.000027964.html"
+    },
+    "metai": {
+      "booth": "テ-H01",
+      "sourceLabel": "PR TIMES (2026/12/11)",
+      "sourceUrl": "https://prtimes.jp/main/html/rd/p/000000038.000126494.html"
+    },
+    "e97y7q": {
+      "booth": "テ-D01・D02",
+      "sourceLabel": "株式会社ステラリンク 公式告知 (2026/12/03)",
+      "sourceUrl": "https://stellarlink.co.jp/info/tokyo-digiconx2027/"
+    },
+    "rzmmqt": {
+      "booth": "テクノロジーゾーン K-05",
+      "sourceLabel": "株式会社タニスタ 公式告知",
+      "sourceUrl": "https://www.tanista.net/post/tokyo-digiconx-2027%E3%81%AB%E5%87%BA%E5%B1%95%E3%81%97%E3%81%BE%E3%81%99"
+    },
+    "irobotics": {
+      "booth": "AB14（隣接 AB13: ドローンフィールドKAWACHI）",
+      "sourceLabel": "株式会社アイ・ロボティクス 公式告知 (2026/12/14)",
+      "sourceUrl": "https://irobotics.jp/news/tokyo-digiconx-2027/"
+    }
+  },
+  "stageHighlights": [
+    {
+      "date": "1/13(水)",
+      "time": "11:30〜12:45",
+      "title": "Tokyo Social Innovation Tech Award 2026 表彰式",
+      "speaker": "受賞企業各社・深津貴之氏（トークセッション）",
+      "note": "ノミネート11社の中から大賞等を発表。閉会後はブースでソリューション体験可能"
+    },
+    {
+      "date": "1/13(水)",
+      "time": "13:30〜14:30",
+      "title": "KADOKAWA夏野CEOに聞く「コンテンツ業界の勝ち筋」",
+      "speaker": "夏野 剛氏（株式会社KADOKAWA CEO）"
+    },
+    {
+      "date": "1/13(水)",
+      "time": "14:30〜15:15",
+      "title": "小島よしおのXR体験",
+      "speaker": "小島よしお氏（公式アンバサダー）"
+    },
+    {
+      "date": "1/14(木)",
+      "time": "10:30〜11:30",
+      "title": "TCIC Showcase 2027",
+      "speaker": "東京コンテンツインキュベーションセンター（登壇予定12社）"
+    },
+    {
+      "date": "1/14(木)",
+      "time": "11:00〜11:50",
+      "title": "アバターは本当の自分になれるのか？～XRアニメーションが描くアイデンティティの未来～",
+      "speaker": "ゆはらかずき氏（VRアニメーション作家）"
+    },
+    {
+      "date": "1/14(木)",
+      "time": "12:00〜12:45",
+      "title": "AI/DX時代の仕事の作り方、見つけ方、働き方",
+      "speaker": "大塚 あみ氏（作家・合同会社Hundreds代表）"
+    },
+    {
+      "date": "1/14(木)",
+      "time": "13:00〜14:00",
+      "title": "フィジカルAIは、どの現場のデータで学ぶのか",
+      "speaker": "zeteoh株式会社・株式会社アドライト（Tokyo NEXT 5G Boosters Project）"
+    },
+    {
+      "date": "1/14(木)",
+      "time": "13:15〜14:00",
+      "title": "AI時代に熱狂するブランドとコミュニティの作り方",
+      "speaker": "福田 恵里氏（SHE株式会社 CEO）"
+    },
+    {
+      "date": "1/15(金)",
+      "time": "11:00〜11:50",
+      "title": "メタバースやAIは人を幸せにするのか？",
+      "speaker": "細田 守氏（アニメーション映画監督）"
+    },
+    {
+      "date": "1/15(金)",
+      "time": "13:00〜13:50",
+      "title": "見たことのないデジタル空間を描く想像力～ソードアート・オンラインに見るメタバースの可能性～",
+      "speaker": "伊藤 智彦氏（アニメーション監督）"
+    }
+  ],
+  "specialFeatures": [
+    "主催者企画「VRビジネス・エントリー・デスク～powered by V～」（株式会社V／協力：ARROVA、TeraDox、ホビージャパン、Honda Motanion）",
+    "体験企画「凱旋公開！XRアニメ『First Virtual Suit』上映会」",
+    "体験企画「Creator Studio NEXT ～AI時代の理想のクリエイティブ環境～」",
+    "Business Matching Lounge内「マッチングコンシェルジュカウンター」常設"
+  ],
+  "awardNominees2026": [
+    "アナウト株式会社（EUREKAα 手術認識支援プログラム）",
+    "MBTリンク株式会社（ライフスタイルセンシング）",
+    "株式会社Octa Robotics（LCI）",
+    "株式会社Cardio Flow Design（iTSurgery@）",
+    "Global Mobility Service株式会社（金融包摂型FinTechサービス）",
+    "株式会社こどもめせん（子育て伴走AIアプリ『こどもめせん』）",
+    "株式会社スカイマティクス（空間データ統合プラットフォーム「くみき」）",
+    "スピーチリンク株式会社（スピーチリンク）",
+    "DFree株式会社（DFree）",
+    "株式会社天地人（宇宙水道局）",
+    "BOVLIFE株式会社（眼鏡型ウェアラブル暗所視・視野支援眼鏡）"
+  ]
+}

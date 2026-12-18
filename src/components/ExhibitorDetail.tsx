@@ -6,6 +6,7 @@ import {
   CheckCircle2,
   ClipboardList,
   ExternalLink,
+  MapPin,
   MessageSquareText,
   Plus,
   Star,
@@ -13,12 +14,13 @@ import {
 } from 'lucide-react';
 import { DEFAULT_QUESTIONS } from '../constants/questions';
 import { formatWebsiteDomain } from '../lib/exhibitors';
-import type { CustomQuestion, Exhibitor, ExhibitorUserRecord, QuestionItem } from '../types';
+import type { BoothInfo, CustomQuestion, Exhibitor, ExhibitorUserRecord, QuestionItem } from '../types';
 import { ExhibitorLogo } from './ExhibitorLogo';
 
 interface ExhibitorDetailProps {
   exhibitor: Exhibitor;
   record: ExhibitorUserRecord;
+  boothInfo?: BoothInfo;
   globalCustomQuestions: CustomQuestion[];
   onBack: () => void;
   onToggleFavorite: () => void;
@@ -51,6 +53,7 @@ function formatTimestamp(iso: string | null): string {
 export function ExhibitorDetail({
   exhibitor,
   record,
+  boothInfo,
   globalCustomQuestions,
   onBack,
   onToggleFavorite,
@@ -123,6 +126,12 @@ export function ExhibitorDetail({
             <h1 className="detail-company-name">{exhibitor.name}</h1>
             <div className="card-meta-line" style={{ marginTop: 6 }}>
               <span className="exhibitor-id-code">ID: {exhibitor.id}</span>
+              {boothInfo && (
+                <span className="status-badge is-booth">
+                  <MapPin size={11} />
+                  小間番号: {boothInfo.booth}
+                </span>
+              )}
               {record.isFavorite && (
                 <span className="status-badge is-rating">
                   <Star size={11} fill="currentColor" />
@@ -170,21 +179,36 @@ export function ExhibitorDetail({
           ))}
         </div>
 
-        {exhibitor.website ? (
-          <a
-            href={exhibitor.website}
-            target="_blank"
-            rel="noopener noreferrer"
-            className="website-link-btn"
-          >
-            <ExternalLink size={14} />
-            <span className="website-link-text">
-              公式Webサイト ({formatWebsiteDomain(exhibitor.website)})
-            </span>
-          </a>
-        ) : (
-          <p className="section-card-sub">公式Webサイトの登録はありません</p>
-        )}
+        <div className="detail-links-row">
+          {exhibitor.website ? (
+            <a
+              href={exhibitor.website}
+              target="_blank"
+              rel="noopener noreferrer"
+              className="website-link-btn"
+            >
+              <ExternalLink size={14} />
+              <span className="website-link-text">
+                公式Webサイト ({formatWebsiteDomain(exhibitor.website)})
+              </span>
+            </a>
+          ) : (
+            <p className="section-card-sub">公式Webサイトの登録はありません</p>
+          )}
+
+          {boothInfo && (
+            <a
+              href={boothInfo.sourceUrl}
+              target="_blank"
+              rel="noopener noreferrer"
+              className="booth-source-link"
+            >
+              <MapPin size={13} />
+              出展告知・小間情報（{boothInfo.sourceLabel}）
+              <ExternalLink size={12} />
+            </a>
+          )}
+        </div>
       </section>
 
       {/* Mobile Segmented Switcher */}

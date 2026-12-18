@@ -913,5 +913,42 @@
     "logo": "logo-purple",
     "tags": [],
     "fullDescription": "公式プロフィールでは、事業内容の詳細はまだ公開されていません。"
+  },
+  {
+    "id": "irobotics",
+    "name": "株式会社アイ・ロボティクス",
+    "categories": [
+      "IoT",
+      "その他技術"
+    ],
+    "description": "過酷な環境向けに用途別カスタマイズできる「BTOドローン」実機展示と、小型ドローン操縦体験を展開。",
+    "website": "https://irobotics.jp/news/tokyo-digiconx-2027/",
+    "initials": "IR",
+    "logo": "logo-blue",
+    "tags": [
+      "BTOドローン",
+      "遠隔ロボティクス",
+      "操縦体験"
+    ],
+    "fullDescription": "有明GYM-EXの隣り合う2小間（AB14：アイ・ロボティクス、AB13：ドローンフィールドKAWACHI）で出展。暗所や配管裏など現場制約に合わせて構成できるBTOドローンの実機展示に加え、卓上ケージでの小型ドローン操縦体験や茨城県河内町の実証施設での屋内飛行・遠隔運用試験の相談に対応します。"
+  },
+  {
+    "id": "v-inc",
+    "name": "株式会社V",
+    "categories": [
+      "XR",
+      "メタバース",
+      "イベント企画・制作等"
+    ],
+    "description": "主催者企画「VRビジネス・エントリー・デスク」を企画・運営。VRChatの企業活用事例展示と導入相談を実施。",
+    "website": "https://v-inc.jp/",
+    "initials": "V",
+    "logo": "logo-purple",
+    "tags": [
+      "VRChat",
+      "主催者企画",
+      "導入相談"
+    ],
+    "fullDescription": "東京都らが構成する実行委員会の主催者企画「VRビジネス・エントリー・デスク～powered by V～」を担当。株式会社ARROVA、株式会社TeraDox、株式会社ホビージャパン、Honda Motanionの4社・プロジェクト協力のもと、VRヘッドセットでのバーチャルナビゲーター案内付きワールド体験と個別導入相談スペースを展開します。"
   }
 ]

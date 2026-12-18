@@ -10,10 +10,19 @@ import {
   createEmptyUserState,
   parseBackupJson,
 } from '../storage';
-import type { Exhibitor, ExhibitorUserRecord, FilterState, UserState } from '../../types';
+import type {
+  Exhibitor,
+  ExhibitorUserRecord,
+  FilterState,
+  LatestEventInfo,
+  UserState,
+} from '../../types';
 
 const exhibitorsPath = path.resolve(process.cwd(), 'public/data/exhibitors.json');
 const exhibitors: Exhibitor[] = JSON.parse(fs.readFileSync(exhibitorsPath, 'utf-8'));
+
+const latestInfoPath = path.resolve(process.cwd(), 'public/data/latest-info.json');
+const latestInfo: LatestEventInfo = JSON.parse(fs.readFileSync(latestInfoPath, 'utf-8'));
 
 const baseFilter: FilterState = {
   nameQuery: '',
@@ -25,8 +34,8 @@ const baseFilter: FilterState = {
 };
 
 describe('Exhibitor dataset integrity', () => {
-  it('validates all 57 provided exhibitors without modification', () => {
-    expect(exhibitors).toHaveLength(57);
+  it('validates all 59 exhibitors (original 57 + 2 verified Dec 2026 additions)', () => {
+    expect(exhibitors).toHaveLength(59);
     for (const item of exhibitors) {
       expect(isValidExhibitor(item)).toBe(true);
     }
@@ -36,6 +45,14 @@ describe('Exhibitor dataset integrity', () => {
     const categories = extractCategories(exhibitors);
     expect(categories).toHaveLength(12);
     expect(categories[0]).toEqual({ name: 'AI', count: 34 });
+  });
+
+  it('ensures every boothNumbers entry in latest-info.json maps to an existing exhibitor', () => {
+    const ids = new Set(exhibitors.map((e) => e.id));
+    expect(Object.keys(latestInfo.boothNumbers)).toHaveLength(7);
+    for (const id of Object.keys(latestInfo.boothNumbers)) {
+      expect(ids.has(id)).toBe(true);
+    }
   });
 });
 
@@ -78,6 +95,30 @@ describe('Combinable search and filtering', () => {
       keywordQuery: 'スマートグラス 手順書',
     });
     expect(res.map((e) => e.id)).toEqual(['episotech']);
+  });
+
+  it('filters by verified booth number in keyword search', () => {
+    const res = filterAndSortExhibitors(
+      exhibitors,
+      records,
+      {
+        ...baseFilter,
+        keywordQuery: 'テ-E02',
+      },
+      latestInfo.boothNumbers
+    );
+    expect(res.map((e) => e.id)).toEqual(['episotech']);
+
+    const droneRes = filterAndSortExhibitors(
+      exhibitors,
+      records,
+      {
+        ...baseFilter,
+        keywordQuery: 'ab14',
+      },
+      latestInfo.boothNumbers
+    );
+    expect(droneRes.map((e) => e.id)).toEqual(['irobotics']);
   });
 
   it('combines name, keyword, category, favorite, and visited filters simultaneously', () => {

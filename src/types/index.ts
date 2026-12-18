@@ -114,3 +114,44 @@ export interface ActivitySummary {
   recentNotes: HighlightItem[];
   nextVisitCandidates: HighlightItem[];
 }
+
+export interface BoothInfo {
+  booth: string;
+  sourceLabel: string;
+  sourceUrl: string;
+}
+
+export interface StageHighlight {
+  date: string;
+  time: string;
+  title: string;
+  speaker: string;
+  note?: string;
+}
+
+export interface LatestEventInfo {
+  lastVerifiedDate: string;
+  officialSiteUrl: string;
+  officialExhibitorsStatus: {
+    state: 'active' | 'temporarily_unavailable';
+    checkedAt: string;
+    note: string;
+  };
+  eventMeta: {
+    officialTitle: string;
+    dates: string;
+    hours: string;
+    venue: string;
+    address: string;
+    access: string;
+    venueNotice: string;
+    admission: string;
+    expectedExhibitors: string;
+    organizer: string;
+    ambassadors: Array<{ name: string; role: string }>;
+  };
+  boothNumbers: Record<string, BoothInfo>;
+  stageHighlights: StageHighlight[];
+  specialFeatures: string[];
+  awardNominees2026: string[];
+}

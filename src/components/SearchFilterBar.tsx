@@ -77,7 +77,7 @@ export function SearchFilterBar({
             id="search-keyword-input"
             type="search"
             className="search-input"
-            placeholder="キーワード検索（概要・詳細・タグ・技術名など）"
+            placeholder="キーワード検索（小間番号・概要・詳細・タグ・技術名など）"
             value={filter.keywordQuery}
             onChange={(e) => onChangeFilter({ keywordQuery: e.target.value })}
           />

@@ -1,4 +1,4 @@
-import type { Exhibitor, ExhibitorUserRecord, FilterState } from '../types';
+import type { BoothInfo, Exhibitor, ExhibitorUserRecord, FilterState } from '../types';
 
 /**
  * Normalizes Japanese / full-width / case variations for forgiving venue-side search.
@@ -26,7 +26,8 @@ export function hasActiveFilters(filter: FilterState): boolean {
 export function filterAndSortExhibitors(
   exhibitors: Exhibitor[],
   records: Record<string, ExhibitorUserRecord>,
-  filter: FilterState
+  filter: FilterState,
+  boothNumbers?: Record<string, BoothInfo>
 ): Exhibitor[] {
   const nameTerms = splitSearchTerms(filter.nameQuery);
   const keywordTerms = splitSearchTerms(filter.keywordQuery);
@@ -58,12 +59,14 @@ export function filterAndSortExhibitors(
       if (!matchesName) return false;
     }
 
-    // 5. Keyword search across name, description, fullDescription, tags, categories, and ID
+    // 5. Keyword search across name, description, fullDescription, tags, categories, ID, and booth number
     if (keywordTerms.length > 0) {
+      const boothText = boothNumbers?.[exhibitor.id]?.booth ?? '';
       const searchableBlob = normalizeText(
         [
           exhibitor.name,
           exhibitor.id,
+          boothText,
           exhibitor.description,
           exhibitor.fullDescription,
           ...exhibitor.tags,

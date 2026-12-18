@@ -1,4 +1,4 @@
-import type { Exhibitor } from '../types';
+import type { Exhibitor, LatestEventInfo } from '../types';
 
 function isNonEmptyString(value: unknown): value is string {
   return typeof value === 'string' && value.length > 0;
@@ -56,6 +56,19 @@ export async function fetchExhibitors(): Promise<Exhibitor[]> {
   }
 
   return raw as Exhibitor[];
+}
+
+export async function fetchLatestEventInfo(): Promise<LatestEventInfo | null> {
+  try {
+    const url = `${import.meta.env.BASE_URL}data/latest-info.json`;
+    const response = await fetch(url);
+    if (!response.ok) return null;
+    const raw: unknown = await response.json();
+    if (!raw || typeof raw !== 'object') return null;
+    return raw as LatestEventInfo;
+  } catch {
+    return null;
+  }
 }
 
 export interface CategoryMeta {
